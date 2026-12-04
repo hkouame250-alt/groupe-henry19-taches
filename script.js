@@ -28,3 +28,6 @@ function ajouterTache() {
     mettreAJourCompteur();
 }
 
+
+bouton.addEventListener("click", ajouterTache);
+
